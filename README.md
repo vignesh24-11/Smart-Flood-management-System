@@ -1,5 +1,5 @@
 
-# FloodGuard Connect
+# Smart Flood Management System
 
 Real-time emergency coordination for flood disasters.
 
